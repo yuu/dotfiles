@@ -15,7 +15,7 @@ export const ${1:$(yas-capitalize-first yas-text)}ContextConsumer = $1Context.Co
 export const use${1:$(yas-capitalize-first yas-text)} = () => {
   const context = useContext($1Context)
   if (context === undefined) {
-    throw new Error('use${1:$(yas-capitalize-first yas-text)} must be used within a ${1:$(yas-capitalize-first yas-text)}Context.Provider')
+    throw new Error('use${1:$(yas-capitalize-first yas-text)} must be used within a ${1:$(yas-capitalize-first yas-text)}ContextProvider')
   }
 
   return context

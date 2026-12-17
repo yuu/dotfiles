@@ -12,7 +12,7 @@ zle -N ghq-list
 bindkey '^xl' ghq-list
 
 function fzf-cdr() {
-    local selected_dir=$(cdr -l | awk '{ print $2 }' | fzf --reverse)
+    local selected_dir=$(cdr -l | sed 's/^[0-9]* *//' | fzf --reverse)
     if [ -n "$selected_dir" ]; then
         BUFFER="cd ${selected_dir}"
         zle accept-line

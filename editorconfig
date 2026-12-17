@@ -70,5 +70,5 @@ indent_size = 2
 [*.{js,mjs,cjs,jsx,ts,mts,cts,tsx,astro}]
 indent_size = 2
 
-[*.{css,scss}]
+[*.{html, css,scss}]
 indent_size = 2

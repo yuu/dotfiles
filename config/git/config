@@ -66,4 +66,5 @@
 [delta]
     navigate = true
     dark = true
+    side-by-side = true
     sline-numbers = true

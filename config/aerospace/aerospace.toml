@@ -77,6 +77,30 @@ persistent-workspaces = [
     10 = ['EV3237', 'secondary', 'EX-LDH241DB']
     'A' = ['Sidecar Display *', 'Built-in Retina Display']
 
+#    1 = 'Built-in Retina Display'
+#    2 = 'Built-in Retina Display'
+#    3 = 'Built-in Retina Display'
+#    4 = 'Built-in Retina Display'
+#    5 = 'Built-in Retina Display'
+#    6 = ['EV3237', 'RTK WQXGA HDR']
+#    7 = ['EV3237', 'RTK WQXGA HDR']
+#    8 = ['EV3237', 'RTK WQXGA HDR']
+#    9 = ['EV3237', 'RTK WQXGA HDR']
+#    10 = ['EV3237', 'RTK WQXGA HDR']
+#    'A' = ['EX-LDH241DB']
+
+#    1 = 'Built-in Retina Display'
+#    2 = 'Built-in Retina Display'
+#    3 = 'Built-in Retina Display'
+#    4 = 'Built-in Retina Display'
+#    5 = 'Built-in Retina Display'
+#    6 = ['EV3237', 'EX-LDH241DB']
+#    7 = ['EV3237', 'EX-LDH241DB']
+#    8 = ['EV3237', 'EX-LDH241DB']
+#    9 = ['EV3237', 'EX-LDH241DB']
+#    10 = ['EV3237', 'EX-LDH241DB']
+#    'A' = ['EX-LDH241DB']
+
 # 'main' binding mode declaration
 # See: https://nikitabobko.github.io/AeroSpace/guide#binding-modes
 # 'main' binding mode must be always presented
@@ -112,55 +136,50 @@ persistent-workspaces = [
 
     # See: https://nikitabobko.github.io/AeroSpace/commands#focus
     # See: https://nikitabobko.github.io/AeroSpace/commands#move
-    alt-h = 'focus --boundaries all-monitors-outer-frame left'
-    alt-j = 'focus --boundaries all-monitors-outer-frame down'
-    alt-k = 'focus --boundaries all-monitors-outer-frame up'
-    alt-l = 'focus --boundaries all-monitors-outer-frame right'
+    cmd-alt-h = 'focus --boundaries all-monitors-outer-frame left'
+    cmd-alt-j = 'focus --boundaries all-monitors-outer-frame down'
+    cmd-alt-k = 'focus --boundaries all-monitors-outer-frame up'
+    cmd-alt-l = 'focus --boundaries all-monitors-outer-frame right'
 
-    alt-shift-h = 'move left'
-    alt-shift-j = 'move down'
-    alt-shift-k = 'move up'
-    alt-shift-l = 'move right'
-
-    alt-ctrl-h = 'move left'
-    alt-ctrl-j = 'move down'
-    alt-ctrl-k = 'move up'
-    alt-ctrl-l = 'move right'
+    cmd-alt-shift-h = 'move left'
+    cmd-alt-shift-j = 'move down'
+    cmd-alt-shift-k = 'move up'
+    cmd-alt-shift-l = 'move right'
 
     # See: https://nikitabobko.github.io/AeroSpace/commands#workspace
-    alt-1 = 'workspace 1'
-    alt-2 = 'workspace 2'
-    alt-3 = 'workspace 3'
-    alt-4 = 'workspace 4'
-    alt-5 = 'workspace 5'
-    alt-6 = 'workspace 6'
-    alt-7 = 'workspace 7'
-    alt-8 = 'workspace 8'
-    alt-9 = 'workspace 9'
-    alt-0 = 'workspace 10'
-    alt-a = 'workspace A'
+    cmd-alt-1 = 'workspace 1'
+    cmd-alt-2 = 'workspace 2'
+    cmd-alt-3 = 'workspace 3'
+    cmd-alt-4 = 'workspace 4'
+    cmd-alt-5 = 'workspace 5'
+    cmd-alt-6 = 'workspace 6'
+    cmd-alt-7 = 'workspace 7'
+    cmd-alt-8 = 'workspace 8'
+    cmd-alt-9 = 'workspace 9'
+    cmd-alt-0 = 'workspace 10'
+    cmd-alt-a = 'workspace A'
 
     # See: https://nikitabobko.github.io/AeroSpace/commands#move-node-to-workspace
-    alt-shift-1 = 'move-node-to-workspace 1'
-    alt-shift-2 = 'move-node-to-workspace 2'
-    alt-shift-3 = 'move-node-to-workspace 3'
-    alt-shift-4 = 'move-node-to-workspace 4'
-    alt-shift-5 = 'move-node-to-workspace 5'
-    alt-shift-6 = 'move-node-to-workspace 6'
-    alt-shift-7 = 'move-node-to-workspace 7'
-    alt-shift-8 = 'move-node-to-workspace 8'
-    alt-shift-9 = 'move-node-to-workspace 9'
-    alt-shift-0 = 'move-node-to-workspace 10'
-    alt-shift-a = 'move-node-to-workspace A'
+    cmd-alt-shift-1 = 'move-node-to-workspace 1'
+    cmd-alt-shift-2 = 'move-node-to-workspace 2'
+    cmd-alt-shift-3 = 'move-node-to-workspace 3'
+    cmd-alt-shift-4 = 'move-node-to-workspace 4'
+    cmd-alt-shift-5 = 'move-node-to-workspace 5'
+    cmd-alt-shift-6 = 'move-node-to-workspace 6'
+    cmd-alt-shift-7 = 'move-node-to-workspace 7'
+    cmd-alt-shift-8 = 'move-node-to-workspace 8'
+    cmd-alt-shift-9 = 'move-node-to-workspace 9'
+    cmd-alt-shift-0 = 'move-node-to-workspace 10'
+    cmd-alt-shift-a = 'move-node-to-workspace A'
 
     # See: https://nikitabobko.github.io/AeroSpace/commands#workspace-back-and-forth
-    alt-tab = 'workspace-back-and-forth'
+    cmd-alt-tab = 'workspace-back-and-forth'
     # See: https://nikitabobko.github.io/AeroSpace/commands#move-workspace-to-monitor
-    alt-shift-tab = 'move-workspace-to-monitor --wrap-around next'
+    cmd-alt-shift-tab = 'move-workspace-to-monitor --wrap-around next'
 
     # See: https://nikitabobko.github.io/AeroSpace/commands#mode
-    alt-shift-semicolon = 'mode service'
-    alt-r = 'mode resize'
+    cmd-alt-shift-semicolon = 'mode service'
+    cmd-alt-r = 'mode resize'
 
 # 'service' binding mode declaration.
 # See: https://nikitabobko.github.io/AeroSpace/guide#binding-modes

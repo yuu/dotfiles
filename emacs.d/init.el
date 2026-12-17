@@ -32,3 +32,39 @@
   (init-loader-load (concat user-emacs-directory "inits")))
 
 ;;; init.el ends here
+
+(custom-set-variables
+ ;; custom-set-variables was added by Custom.
+ ;; If you edit it by hand, you could mess it up, so be careful.
+ ;; Your init file should contain only one such instance.
+ ;; If there is more than one, they won't work right.
+ '(safe-local-variable-values
+    '((eglot-server-programs
+        (((js-ts-mode :language-id "javascript")
+           (tsx-ts-mode :language-id "typescriptreact")
+           (typescript-ts-mode :language-id "typescript"))
+          "rass" "--" "node_modules/.bin/typescript-language-server"
+          "--stdio"))
+       (eglot-server-programs
+         (((js-ts-mode :language-id "javascript")
+            (tsx-ts-mode :language-id "typescriptreact")
+            (typescript-ts-mode :language-id "typescript"))
+           "rass" "--" "node_modules/.bin/tsserver" "--stdio"))
+       (eglot-server-programs
+         (((js-ts-mode :language-id "javascript")
+            (tsx-ts-mode :language-id "typescriptreact")
+            (typescript-ts-mode :language-id "typescript"))
+           "rass" "--" "node_modules/.bin/typescript-language-server"
+           "--stdio" "--" "node_modules/.bin/oxlint" "--lsp"))
+       (eglot-server-programs
+         (((js-ts-mode :language-id "javascript")
+            (tsx-ts-mode :language-id "typescriptreact")
+            (typescript-ts-mode :language-id "typescript"))
+           "rass" "--" "node_modules/.bin/tsc" "--lsp" "--stdio" "--"
+           "node_modules/.bin/oxlint" "--lsp")))))
+(custom-set-faces
+ ;; custom-set-faces was added by Custom.
+ ;; If you edit it by hand, you could mess it up, so be careful.
+ ;; Your init file should contain only one such instance.
+ ;; If there is more than one, they won't work right.
+ )

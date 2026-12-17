@@ -7,3 +7,4 @@ emacs.d/history
 *.elc
 config/yazi/plugins
 config/navi/navi.log
+config/ghostty/local

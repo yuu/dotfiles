@@ -1,0 +1,7 @@
+# -*- mode: snippet -*-
+# name: rr client loader
+# key: rrclientloader
+# --
+export async function clientLoader({ ${1:params} }: Route.ClientLoaderArgs) {
+  $0
+}

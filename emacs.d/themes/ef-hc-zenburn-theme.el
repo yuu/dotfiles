@@ -158,7 +158,7 @@
 
          (bg-mode-line       "#2D2D2D")  ; hc-zenburn-bg-05
          (fg-mode-line       "#DCDCCC")  ; hc-zenburn-fg
-         (bg-completion      "#383838")  ; hc-zenburn-bg+05
+         (bg-completion      "#5E5E5E")  ; hc-zenburn-bg+3
          (bg-hover           "#4E4E4E")  ; hc-zenburn-bg+2
          (bg-hover-secondary "#3E3E3E")  ; hc-zenburn-bg+1
          (bg-hl-line         "#383838")  ; hc-zenburn-bg+05

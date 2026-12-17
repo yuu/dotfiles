@@ -71,3 +71,55 @@ font-size = 13
 keybind = super+shift+a=text:vim --clean '+se titlestring=ghostty-screen tgc ls=0 nolist|ter++curwin cat\x20
 keybind = chain=write_screen_file:paste,vt
 keybind = chain=text:'\n
+
+# --- ported from wezterm ---
+
+window-height = 50
+window-width = 180
+# 250000 lines x 180 cols x 8 byte/cell ≈ 360MB (per surface, lazily allocated)
+scrollback-limit = 360000000
+macos-titlebar-style = tabs
+
+# machine-local overrides (font-size etc.), not tracked in git
+config-file = ?local
+
+# leader: ctrl+t
+keybind = ctrl+t>ctrl+t=text:\x14
+
+# tab
+keybind = ctrl+t>c=new_tab
+keybind = ctrl+t>x=close_tab
+keybind = ctrl+t>ctrl+l=next_tab
+keybind = ctrl+t>ctrl+h=previous_tab
+keybind = ctrl+t>shift+[=move_tab:-1
+keybind = ctrl+t>shift+]=move_tab:1
+keybind = ctrl+t>1=goto_tab:1
+keybind = ctrl+t>2=goto_tab:2
+keybind = ctrl+t>3=goto_tab:3
+keybind = ctrl+t>4=goto_tab:4
+keybind = ctrl+t>5=goto_tab:5
+keybind = ctrl+t>6=goto_tab:6
+keybind = ctrl+t>7=goto_tab:7
+keybind = ctrl+t>8=goto_tab:8
+keybind = ctrl+t>9=last_tab
+keybind = ctrl+t>,=prompt_tab_title
+
+# split
+keybind = ctrl+t>\=new_split:right
+keybind = ctrl+t>-=new_split:down
+keybind = ctrl+t>h=goto_split:left
+keybind = ctrl+t>j=goto_split:down
+keybind = ctrl+t>k=goto_split:up
+keybind = ctrl+t>l=goto_split:right
+keybind = ctrl+t>shift+h=resize_split:left,100
+keybind = ctrl+t>shift+j=resize_split:down,100
+keybind = ctrl+t>shift+k=resize_split:up,100
+keybind = ctrl+t>shift+l=resize_split:right,100
+
+# misc
+keybind = shift+enter=text:\x1b\r
+keybind = performable:page_up=scroll_page_up
+keybind = performable:page_down=scroll_page_down
+
+# do not dim unfocused splits
+unfocused-split-opacity = 1
